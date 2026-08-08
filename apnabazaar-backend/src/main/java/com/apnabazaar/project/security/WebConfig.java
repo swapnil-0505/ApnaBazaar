@@ -18,10 +18,11 @@ public class WebConfig implements WebMvcConfigurer {
     "http://localhost:3000",
     "http://localhost:5173",
     frontEndUrl,
-    "https://apnabazaar-4rldhlgsd-swapnil-0505s-projects.vercel.app"
+    "https://apna-bazaar-psi.vercel.app"
 )
                 .allowedMethods("GET","POST","PUT","DELETE","OPTIONS")
                 .allowedHeaders("*")
                 .allowCredentials(true);
     }
 }
+
