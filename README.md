@@ -4,7 +4,11 @@
 
 ApnaBazaar is a \*\*full-stack e-commerce web application\*\* designed to provide a smooth online shopping experience. The platform supports \*\*users, sellers, and admins\*\*, making it a complete multi-vendor e-commerce solution. The project includes a modern frontend, a robust backend, and supporting project documentation.
 
+---
 
+## 🌐 Live Demo
+
+* [https://apna-bazaar-psi.vercel.app](https://apna-bazaar-psi.vercel.app)
 
 ---
 
